@@ -1,0 +1,32 @@
+Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+=== Circles.lean ===
+'Circles.circle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circles.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circles.gaps_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circles.six_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Odd.lean ===
+'Circles.odd_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Infinite.lean ===
+'Circles.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circles.arbitrarily_large_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== First.lean ===
+'Circles.firstExec_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circles.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circles.first_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Boundary.lean ===
+'Circles.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Density.lean ===
+'Circles.lower_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circles.liminf_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== CheckTable.lean ===
+'Circles.computed' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Circles.all_omitted' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+(1000, some 1166, some 2319)
+=== Rows.lean ===
+1201 first indices computed
+PASS
+A393562: 10001 terms verified against the recorded digest
+A393699: 1201 terms verified against the recorded digest
+A393700: 500 terms verified against the recorded digest
+A393699: all 1201 executable Lean indices agree
+A393700: 1000 entries agree with CheckTable.lean and direct row counts
