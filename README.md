@@ -6,6 +6,14 @@ This repository addresses a question of Hugo Pfoertner in [A393700](https://oeis
 
 For radius squared $n$, write $A(n)$ for the number of first-quadrant unit lattice squares having a vertex strictly inside the circle and another strictly outside it.
 
+![Green squares have vertices strictly on opposite sides of the circle. Five, four and five cells count at squared radii seven, eight and nine.](squares.svg)
+
+**Why can the count go down as the circle grows?** At $n=8$ the arc goes through $(2,2)$, marked in orange. The square below and to the left of that point has no vertex strictly outside the circle. The one above and to the right has none strictly inside. Neither counts at this radius. The two other squares touching the point still straddle the arc.
+
+**中文导读**　绿色方格各有顶点严格落在圆内和圆外。半径平方从 7 增到 8，再增到 9，方格数却从 5 降到 4 又回到 5。关键在于橙色顶点恰好落在圆周上，不能算作圆内或圆外。下文给出遗漏偶数的有限判定方法和奇数首次出现的位置。
+
+## Results
+
 * **Even values.** To decide whether $2m$ occurs, it suffices to test $n=2k^2$ for $1\le k\le m$. In particular, 6 never occurs.
 * **Missing values.** Among $2,4,\ldots,2M$, the lower limit of the missing fraction is at least $1-1/\sqrt{2}$. The proof gives an explicit threshold for every rational below this constant. The existence or exact value of a limiting density is left open.
 * **Odd values.** Every odd integer greater than 1 occurs at least twice. The first index giving 1 is 1. For $m\ge1$, the first index giving $2m+1$ is $m^2+2$, increased by 1 exactly when $m^2+2$ is a sum of two positive squares.
@@ -13,6 +21,8 @@ For radius squared $n$, write $A(n)$ for the number of first-quadrant unit latti
 The [extended table](data/a393700-1000.txt) lists **half** the omitted even values. Its first 500 entries agree with Pfoertner's table. Entry 1000 is 2319, corresponding to the missing value 4638.
 
 ## Reproduce
+
+For the data checks alone, run `python3 check_data.py` with Python 3.9 or later. This compares the recorded prefixes and recomputes the extended table offline.
 
 Use Lean **4.28.0** and its standard library. The scripts do not fetch dependencies. With that toolchain already available, run the following commands from this directory.
 
